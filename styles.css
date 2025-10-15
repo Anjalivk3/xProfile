@@ -1,0 +1,46 @@
+*{
+    margin: 0px;
+}
+
+.profile-box{
+    background-color: #ff574a;
+    color: #fff;
+    border-radius: 20px;
+    text-align: center;
+    padding: 40px 90px;   
+    margin: 20vh 20vw;
+}
+
+
+.profile-pic{
+    width: 150px;
+    padding: 6px;
+    border: 5px solid snow;
+    border-radius: 50%;
+}
+.profile-box h3{
+margin-top: 20px;
+}
+
+.setting-icon, .menu-icon{
+    width: 25px;
+}
+
+.icons{        
+    display: flex;
+    justify-content: space-between;
+    margin: 0px -50px;
+}
+
+.social-media{
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+.social-media img{
+    width: 20px;
+    margin: 0px 5px;
+}
+
+.social-media:hover{
+    cursor: pointer;
+}
